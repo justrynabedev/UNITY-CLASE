@@ -16,6 +16,7 @@ public class BallMovement : MonoBehaviour
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        rb.constraints |= RigidbodyConstraints.FreezeRotation;
         radius = GetComponent<Collider>().bounds.extents.y;
     }
 
